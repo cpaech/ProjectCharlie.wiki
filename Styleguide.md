@@ -16,6 +16,9 @@ Willkommen zum Styleguide dieses Projekts.
 
 Dieser Styleguide legt die Regeln für einheitlichen, lesbaren und wartbaren Code im Projekt fest.
 
+Codesprache: Englisch
+Allgemeine Dokumentationssprache: Deutsch
+
 ---
 
 ## Namenskonventionen
